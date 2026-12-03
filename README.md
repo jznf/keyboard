@@ -79,16 +79,9 @@ The U.S. dead key Option + `E` still works and now also makes `ý ĺ ŕ ń ś ź
 ## Changing the layout
 
 Edit `US-Czech.keylayout` directly; the comments in the file explain its
-structure. Then run:
-
-```sh
-./tools/check.sh
-```
-
-It installs the file and lists every key and dead-key sequence that differs
-from Apple's U.S. layout, as macOS actually interprets it. If macOS cannot
-load the file, it prints the error instead. Log out and back in afterwards so
-running apps pick up the change.
+structure. Then run `./install.sh` and log out and back in so running apps
+pick up the change. If the layout disappears from the input sources after an
+edit, macOS could not parse the file.
 
 Two rules the file format enforces: write `& " < >` as `&#x0026;` `&#x0022;`
 `&#x003C;` `&#x003E;` (named entities such as `&amp;` are silently dropped),
